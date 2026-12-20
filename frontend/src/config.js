@@ -1,1 +1,1 @@
-export const API_URL = "http://localhost/ambaglumina-activity5/backend";
+export const API_URL = "http://localhost/ambaglumina-activity5/backend/api";
