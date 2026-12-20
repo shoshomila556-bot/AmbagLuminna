@@ -1,4 +1,4 @@
-## My system: <AMBAGLUMINA: Donation Drive Tracker from PROJECT.md>
+## <AMBAGLUMINA: Donation Drive Tracker from PROJECT.md>
 
 **Developer:** <HoneyJoyMila> (<BSIT-3E>)
 
